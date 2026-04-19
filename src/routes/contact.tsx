@@ -33,7 +33,7 @@ function ContactPage() {
           <span className="inline-block rounded-full bg-coral/10 px-4 py-1.5 text-xs tracking-[0.2em] uppercase text-coral">
             Get in Touch
           </span>
-          <h1 className="mt-5 text-4xl md:text-5xl">We'd love to hear from you</h1>
+          <h1 className="mt-5 text-4xl md:text-5xl">I'd love to hear from you</h1>
           <p className="mt-5 text-lg text-driftwood/75">
             Send a message and Dr. Mueller will respond personally — usually within one business day.
           </p>
