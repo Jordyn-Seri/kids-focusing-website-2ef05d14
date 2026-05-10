@@ -72,7 +72,9 @@ function HomePage() {
             Helping Children and Families Find Their Footing
           </h1>
           <p className="mt-6 text-lg md:text-xl text-driftwood/75 max-w-2xl mx-auto">
-            Child &amp; Adolescent Psychology with Dr. Janet E. Mueller, Psy.D — nearly three decades of warm, grounded care.
+            Child &amp; Adolescent Psychology with Dr. Janet E. Mueller, Psy.D
+            <br />
+            Nearly three decades of warm, grounded care.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
             <Link
