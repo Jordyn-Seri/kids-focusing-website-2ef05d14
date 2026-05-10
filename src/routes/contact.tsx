@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Wave } from "@/components/Wave";
 import { MapPin, Phone, Mail, Video } from "lucide-react";
-import { useState } from "react";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -35,15 +34,36 @@ function ContactPage() {
           </span>
           <h1 className="mt-5 text-4xl md:text-5xl">I'd love to hear from you</h1>
           <p className="mt-5 text-lg text-driftwood/75">
-            Send a message and Dr. Mueller will respond personally — usually within one business day.
+            Call or email Dr. Mueller directly to schedule your free consultation — she responds personally, usually within one business day.
           </p>
         </div>
         <Wave fill={SAND} />
       </section>
 
       <section style={{ backgroundColor: SAND }} className="relative">
-        <div className="mx-auto max-w-6xl px-6 py-20 md:py-24 grid gap-10 lg:grid-cols-[1.2fr,1fr]">
-          <ContactForm />
+        <div className="mx-auto max-w-3xl px-6 py-20 md:py-24 space-y-8">
+          <div className="grid gap-5 sm:grid-cols-2">
+            <a
+              href="tel:5168226212"
+              className="group rounded-3xl bg-white p-7 ring-1 ring-border shadow-sm hover:shadow-md hover:-translate-y-0.5 transition text-center"
+            >
+              <div className="mx-auto inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-coral/10 text-coral">
+                <Phone size={24} />
+              </div>
+              <h3 className="mt-4 text-lg">Call</h3>
+              <p className="mt-1 font-display text-2xl text-driftwood group-hover:text-coral transition">516-822-6212</p>
+            </a>
+            <a
+              href="mailto:jmuellerpsyd@gmail.com"
+              className="group rounded-3xl bg-white p-7 ring-1 ring-border shadow-sm hover:shadow-md hover:-translate-y-0.5 transition text-center"
+            >
+              <div className="mx-auto inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-coral/10 text-coral">
+                <Mail size={24} />
+              </div>
+              <h3 className="mt-4 text-lg">Email</h3>
+              <p className="mt-1 font-display text-xl text-driftwood group-hover:text-coral transition break-all">jmuellerpsyd@gmail.com</p>
+            </a>
+          </div>
 
           <div className="space-y-6">
             <div className="rounded-3xl bg-white p-7 ring-1 ring-border">
@@ -75,76 +95,5 @@ function ContactPage() {
         <Wave fill="#4F4A41" />
       </section>
     </>
-  );
-}
-
-function ContactForm() {
-  const [sent, setSent] = useState(false);
-
-  function onSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const form = e.currentTarget;
-    const data = new FormData(form);
-    const subject = encodeURIComponent("New inquiry from Kids Focusing website");
-    const body = encodeURIComponent(
-      `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nPhone: ${data.get("phone")}\n\n${data.get("message")}`,
-    );
-    window.location.href = `mailto:jmuellerpsyd@gmail.com?subject=${subject}&body=${body}`;
-    setSent(true);
-  }
-
-  return (
-    <form onSubmit={onSubmit} className="rounded-3xl bg-white p-7 md:p-9 ring-1 ring-border shadow-sm space-y-5">
-      <div className="grid gap-5 sm:grid-cols-2">
-        <Field label="Name" name="name" required />
-        <Field label="Phone" name="phone" type="tel" />
-      </div>
-      <Field label="Email" name="email" type="email" required />
-      <div>
-        <label className="block text-sm text-driftwood/80 mb-1.5">Message</label>
-        <textarea
-          name="message"
-          required
-          rows={5}
-          className="w-full rounded-xl border border-input bg-background px-4 py-3 text-driftwood outline-none focus:ring-2 focus:ring-coral/40 focus:border-coral transition"
-          placeholder="Tell us a bit about what's going on…"
-        />
-      </div>
-      <button
-        type="submit"
-        className="w-full rounded-full bg-coral px-7 py-3.5 text-white font-medium shadow-md hover:opacity-90 transition"
-      >
-        Send Message
-      </button>
-      {sent && (
-        <p className="text-sm text-seaglass-foreground text-center text-driftwood/70">
-          Your email client should open. If not, write us directly at jmuellerpsyd@gmail.com.
-        </p>
-      )}
-    </form>
-  );
-}
-
-function Field({
-  label,
-  name,
-  type = "text",
-  required,
-}: {
-  label: string;
-  name: string;
-  type?: string;
-  required?: boolean;
-}) {
-  return (
-    <div>
-      <label className="block text-sm text-driftwood/80 mb-1.5">{label}</label>
-      <input
-        type={type}
-        name={name}
-        required={required}
-        className="w-full rounded-xl border border-input bg-background px-4 py-3 text-driftwood outline-none focus:ring-2 focus:ring-coral/40 focus:border-coral transition"
-      />
-    </div>
   );
 }
