@@ -25,12 +25,12 @@ const BG = "#FBF8F2";
 const SAND = "#F5EFE4";
 
 const services = [
-  { icon: Baby, title: "Child & Adolescent Therapy", desc: "Ages toddler through teen — individual and family sessions tailored to each child's stage and needs." },
+  { icon: Baby, title: "Child & Adolescent Therapy", desc: "Ages toddler through teen. Individual and family sessions tailored to each child's stage and needs." },
   { icon: Cloud, title: "Anxiety & Depression", desc: "Evidence-based approaches to help children identify and manage worry and low mood." },
-  { icon: Target, title: "ADHD & Executive Functioning (Kids Focusing)", desc: "Practical strategies for planning, organization, focus, and self-control." },
+  { icon: Target, title: "ADHD & Executive Functioning", desc: "Practical strategies for planning, organization, focus, and self-control." },
   { icon: Leaf, title: "Mindfulness-Based Therapy", desc: "Techniques to build emotional regulation and present-moment awareness." },
   { icon: Home, title: "Family Therapy", desc: "Partnering with parents to create consistent, supportive home environments." },
-  { icon: Video, title: "Telehealth Sessions", desc: "Available for clients across New York — secure, comfortable, and convenient." },
+  { icon: Video, title: "Telehealth Sessions", desc: "Available for clients across New York. Secure, comfortable, and convenient." },
 ];
 
 function ServicesPage() {
@@ -43,7 +43,7 @@ function ServicesPage() {
           </span>
           <h1 className="mt-5 text-4xl md:text-5xl">Care that meets your child where they are</h1>
           <p className="mt-5 text-lg text-driftwood/75">
-            A warm, individualized approach for every family — in person in Plainview, NY or via telehealth.
+            A warm, individualized approach for every family in person in Plainview, NY or via telehealth
           </p>
         </div>
         <Wave fill={SAND} />
