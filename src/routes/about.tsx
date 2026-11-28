@@ -71,7 +71,7 @@ function AboutPage() {
             Dr. Janet E. Mueller, Psy.D, is a licensed child and adolescent psychologist with nearly three decades of experience helping children, teens, and families thrive. She received her doctorate in school psychology from Ferkauf Graduate School of Psychology at Yeshiva University (1993) and holds a Post-Doctorate Certificate in Forensic Psychology from St. John's University.
           </p>
           <p>
-            Dr. Mueller specializes in anxiety, depression, ADHD, behavioral challenges, mood disorders, trauma, and executive functioning difficulties. She integrates mindfulness techniques into her work to help young clients build focus, emotional regulation, and lasting resilience. She founded <em>Kids Focusing, Inc.</em> — a specialized framework of strategies developed to help children struggling with self-control — after recognizing a growing need among her young clients.
+            Dr. Mueller specializes in anxiety, depression, ADHD, behavioral challenges, mood disorders, trauma, and executive functioning difficulties. She integrates mindfulness techniques into her work to help young clients build focus, emotional regulation, and lasting resilience. She founded Kids Focusing, a specialized framework of strategies developed to help children struggling with self-control, after recognizing a growing need among her young clients.
           </p>
           <p>
             Dr. Mueller spent 10 years as a school psychologist with the NYC Board of Education and continues to consult with Long Island schools. She serves as coordinator of the professionally led Resolve Support Groups of Long Island. In addition to her private practice, she serves as a Psychological Evaluator at Veterans Evaluation Services.
