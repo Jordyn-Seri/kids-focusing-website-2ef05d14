@@ -25,8 +25,6 @@ const BG = "#FBF8F2";
 const SHELL = "#F4DDD2";
 const SAND = "#F5EFE4";
 
-const credentials = ["Psy.D", "29 Years in Practice", "APA Member", "Hebrew-Speaking", "Telehealth Available"];
-
 function AboutPage() {
   return (
     <>
@@ -49,16 +47,6 @@ function AboutPage() {
             <p className="mt-5 text-lg text-driftwood/75 leading-relaxed">
               Dr. Janet E. Mueller, Psy.D, has spent nearly three decades helping children, teens, and families find calm, focus, and resilience.
             </p>
-            <div className="mt-7 flex flex-wrap gap-2">
-              {credentials.map((c) => (
-                <span
-                  key={c}
-                  className="rounded-full bg-white px-4 py-1.5 text-xs font-medium text-driftwood ring-1 ring-border"
-                >
-                  {c}
-                </span>
-              ))}
-            </div>
           </div>
         </div>
         <Wave fill={SAND} />
