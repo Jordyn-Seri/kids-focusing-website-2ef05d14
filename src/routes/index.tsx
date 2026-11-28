@@ -10,9 +10,11 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Dr. Janet E. Mueller, Psy.D — 29 years helping children and families with anxiety, ADHD, mindfulness, and family support. In-person & telehealth.",
+          "Dr. Janet E. Mueller, Psy.D — therapy from toddler through teen for anxiety, depression, ADHD, mindfulness, and family support. In-person & telehealth.",
       },
       { property: "og:title", content: "Kids Focusing — Helping children find their footing" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         property: "og:description",
         content: "Child & adolescent psychology in Plainview, NY. In-person & telehealth.",
@@ -27,7 +29,7 @@ const SANDSTONE_BG = "#F5EFE4";
 const BG = "#FBF8F2";
 
 const specialties = [
-  { icon: Brain, title: "Anxiety", desc: "Gentle, evidence-based tools to ease worry and build confidence.", tone: "bg-seaglass/30" },
+  { icon: Brain, title: "Anxiety & Depression", desc: "Gentle, evidence-based tools to manage worry and low mood and build confidence.", tone: "bg-seaglass/30" },
   { icon: Sparkles, title: "ADHD & Executive Functioning", desc: "Practical strategies for focus, planning and self-control.", tone: "bg-sandstone/60" },
   { icon: HeartHandshake, title: "Mindfulness", desc: "Present-moment skills that grow lasting emotional regulation.", tone: "bg-shellpink/40" },
   { icon: Users, title: "Family Support", desc: "Partnering with parents to create steady, supportive homes.", tone: "bg-seaglass/30" },
@@ -80,12 +82,6 @@ function HomePage() {
             >
               Schedule a Free Consultation
             </Link>
-            <Link
-              to="/services"
-              className="rounded-full bg-white/80 px-7 py-3.5 text-driftwood font-medium ring-1 ring-border hover:bg-white transition"
-            >
-              Explore Services
-            </Link>
           </div>
         </div>
         <Wave fill={SANDSTONE_BG} />
@@ -97,7 +93,7 @@ function HomePage() {
           <div className="text-center max-w-2xl mx-auto mb-14">
             <h2 className="text-3xl md:text-4xl">A practice rooted in calm and care</h2>
             <p className="mt-4 text-driftwood/75">
-              Specialized support for the challenges children and teens face today
+              Individual and family therapy from toddler through teen, tailored to each child's stage and needs
             </p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

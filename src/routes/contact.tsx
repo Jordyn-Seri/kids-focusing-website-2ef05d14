@@ -12,6 +12,8 @@ export const Route = createFileRoute("/contact")({
           "Contact Dr. Janet Mueller in Plainview, NY. 516-822-6212 · jmuellerpsyd@gmail.com. In-person and telehealth available.",
       },
       { property: "og:title", content: "Contact Kids Focusing" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         property: "og:description",
         content: "Reach out to schedule a free consultation.",

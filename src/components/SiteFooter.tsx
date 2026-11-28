@@ -19,7 +19,6 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm">
             <li><Link to="/" className="hover:text-coral">Home</Link></li>
             <li><Link to="/about" className="hover:text-coral">About</Link></li>
-            <li><Link to="/services" className="hover:text-coral">Services</Link></li>
             <li><Link to="/contact" className="hover:text-coral">Contact</Link></li>
           </ul>
         </div>

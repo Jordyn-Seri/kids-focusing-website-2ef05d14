@@ -5,7 +5,6 @@ import { Menu, X } from "lucide-react";
 const links = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
-  { to: "/services", label: "Services" },
   { to: "/contact", label: "Contact" },
 ] as const;
 

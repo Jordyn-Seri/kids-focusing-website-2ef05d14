@@ -12,6 +12,8 @@ export const Route = createFileRoute("/about")({
           "Licensed child and adolescent psychologist with 29 years of experience. Plainview, NY — in-person and telehealth.",
       },
       { property: "og:title", content: "About Dr. Janet E. Mueller, Psy.D" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         property: "og:description",
         content: "29 years helping children, teens, and families thrive.",
