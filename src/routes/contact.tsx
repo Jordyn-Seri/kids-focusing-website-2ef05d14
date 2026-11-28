@@ -34,7 +34,7 @@ function ContactPage() {
           </span>
           <h1 className="mt-5 text-4xl md:text-5xl">I'd love to hear from you</h1>
           <p className="mt-5 text-lg text-driftwood/75">
-            Call or email Dr. Mueller directly to schedule your free consultation — she responds personally, usually within one business day.
+            Call or email Dr. Mueller to schedule your free consultation
           </p>
         </div>
         <Wave fill={SAND} />
@@ -72,7 +72,7 @@ function ContactPage() {
                 <li className="flex gap-3"><MapPin size={18} className="text-coral mt-0.5 shrink-0" /><span>135 Grace Street<br/>Plainview, NY 11803</span></li>
                 <li className="flex gap-3"><Phone size={18} className="text-coral mt-0.5 shrink-0" /><a href="tel:5168226212" className="hover:text-coral">516-822-6212</a></li>
                 <li className="flex gap-3"><Mail size={18} className="text-coral mt-0.5 shrink-0" /><a href="mailto:jmuellerpsyd@gmail.com" className="hover:text-coral break-all">jmuellerpsyd@gmail.com</a></li>
-                <li className="flex gap-3"><Video size={18} className="text-coral mt-0.5 shrink-0" /><span>In-person & Telehealth available</span></li>
+                <li className="flex gap-3"><Video size={18} className="text-coral mt-0.5 shrink-0" /><span>In-person & Telehealth</span></li>
               </ul>
               <p className="mt-6 text-xs text-driftwood/60 italic border-t border-border pt-4">
                 Dr. Mueller does not accept insurance. Private pay only.
