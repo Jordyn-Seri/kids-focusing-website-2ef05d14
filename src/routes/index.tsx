@@ -65,10 +65,7 @@ function HomePage() {
           }}
         />
         <div className="relative mx-auto max-w-6xl px-6 pt-20 pb-32 md:pt-28 md:pb-40 text-center">
-          <span className="inline-block rounded-full bg-white/70 px-4 py-1.5 text-xs tracking-[0.2em] uppercase text-driftwood/70 ring-1 ring-border">
-            Plainview, NY · In-Person & Telehealth
-          </span>
-          <h1 className="mt-6 font-display text-4xl md:text-6xl leading-[1.1] text-driftwood max-w-3xl mx-auto">
+          <h1 className="font-display text-4xl md:text-6xl leading-[1.1] text-driftwood max-w-3xl mx-auto">
             Helping Children and Families Find Their Footing
           </h1>
           <p className="mt-6 text-lg md:text-xl text-driftwood/75 max-w-2xl mx-auto">
