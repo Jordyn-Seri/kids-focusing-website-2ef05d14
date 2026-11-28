@@ -71,7 +71,7 @@ function HomePage() {
           <p className="mt-6 text-lg md:text-xl text-driftwood/75 max-w-2xl mx-auto">
             Child &amp; Adolescent Psychology with Dr. Janet E. Mueller, Psy.D
             <br />
-            Nearly three decades of warm, grounded care.
+            Nearly three decades of warm, grounded care
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -97,7 +97,7 @@ function HomePage() {
           <div className="text-center max-w-2xl mx-auto mb-14">
             <h2 className="text-3xl md:text-4xl">A practice rooted in calm and care</h2>
             <p className="mt-4 text-driftwood/75">
-              Specialized support for the challenges children and teens face today.
+              Specialized support for the challenges children and teens face today
             </p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
