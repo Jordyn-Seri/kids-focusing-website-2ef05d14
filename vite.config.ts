@@ -6,4 +6,14 @@
 // You can pass additional config via defineConfig({ vite: { ... } }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
-export default defineConfig();
+// GitHub Pages build: set by .github/workflows/deploy.yml. Lovable's own preview is unaffected.
+const pagesBase = process.env.GITHUB_PAGES_BASE;
+
+export default defineConfig(
+  pagesBase
+    ? {
+        tanstackStart: { prerender: { enabled: true, crawlLinks: true } },
+        vite: { base: pagesBase, preview: { host: "127.0.0.1" } },
+      }
+    : {},
+);
