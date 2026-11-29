@@ -29,7 +29,7 @@ jobs:
           GITHUB_PAGES_BASE: /kids-focusing-website-2ef05d14/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist/client
+          path: .output/public
 
   deploy:
     needs: build
